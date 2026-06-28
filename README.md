@@ -6,13 +6,12 @@ A minimalist, focus-driven productivity application built with **Flutter** and *
 
 ## ✨ Features
 
-- **Secure Authentication:** Robust Login and Registration system using Firebase Auth.
-- **Real-time Synchronization:** Powered by Cloud Firestore, tasks sync instantly across devices with sub-100ms latency.
+- **Secure Authentication:** Login and Registration system using Firebase Auth.
 - **Complete CRUD Operations:** 
-  - **Create:** Rapid task entry via a dedicated white-accented interface.
-  - **Read:** A dynamic, numbered dashboard displaying tasks in order of creation.
-  - **Update:** Intuitive editing of task titles and descriptions.
-  - **Delete:** Integrated trash-action with a safety confirmation dialog to prevent data loss.
+  - **Create:** Add a new task.
+  - **Read:** Display all tasks created by the currently logged-in user.
+  - **Update:** Edit an existing task title and description.
+  - **Delete:** Delete an existing task.
 - **Modern UI/UX:**
   - Deep Forest Green theme (`#2D5A27`).
   - Elevated card-based information architecture.
