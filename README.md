@@ -26,17 +26,6 @@ A minimalist, focus-driven productivity application built with **Flutter** and *
 - **Frontend:** [Flutter](https://flutter.dev/) (Dart)
 - **Backend:** [Firebase Authentication](https://firebase.google.com/products/auth) & [Cloud Firestore](https://firebase.google.com/products/firestore)
 - **State Management:** Real-time Streams (`StreamBuilder`)
-- **Date Formatting:** `intl` package
-
----
-
-## 📸 Screenshots
-
-| Login Screen | Dashboard | Add Task |
-| :---: | :---: | :---: |
-| ![Login](https://via.placeholder.com/200x400?text=Login+Screen) | ![Dashboard](https://via.placeholder.com/200x400?text=Dashboard) | ![Add Task](https://via.placeholder.com/200x400?text=Add+Task) |
-
-*(Note: Replace these placeholders with your own screenshots once uploaded to GitHub)*
 
 ---
 
@@ -45,10 +34,3 @@ A minimalist, focus-driven productivity application built with **Flutter** and *
 ### Prerequisites
 - Flutter SDK installed on your machine.
 - A Firebase project created in the [Firebase Console](https://console.firebase.google.com/).
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-   cd YOUR_REPO_NAME
